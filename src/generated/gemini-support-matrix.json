@@ -5,8 +5,9 @@
     "description": "EPUB ebook",
     "models": {
       "gemini-flash-latest": {
-        "inline": true,
-        "fileApi": true
+        "inline": false,
+        "fileApi": true,
+        "inlineErrorClass": "mime_rejected"
       }
     }
   },
@@ -16,8 +17,9 @@
     "description": "GraphQL",
     "models": {
       "gemini-flash-latest": {
-        "inline": true,
-        "fileApi": true
+        "inline": false,
+        "fileApi": true,
+        "inlineErrorClass": "mime_rejected"
       }
     }
   },
@@ -27,8 +29,9 @@
     "description": "GZIP archive",
     "models": {
       "gemini-flash-latest": {
-        "inline": true,
-        "fileApi": true
+        "inline": false,
+        "fileApi": true,
+        "inlineErrorClass": "mime_rejected"
       }
     }
   },
@@ -60,8 +63,9 @@
     "description": "JSON-LD",
     "models": {
       "gemini-flash-latest": {
-        "inline": true,
-        "fileApi": true
+        "inline": false,
+        "fileApi": true,
+        "inlineErrorClass": "mime_rejected"
       }
     }
   },
@@ -71,9 +75,9 @@
     "description": "Word document (legacy)",
     "models": {
       "gemini-flash-latest": {
-        "inline": false,
+        "inline": true,
         "fileApi": true,
-        "inlineErrorClass": "unknown"
+        "inlineErrorClass": "content_invalid"
       }
     }
   },
@@ -83,8 +87,9 @@
     "description": "Binary data",
     "models": {
       "gemini-flash-latest": {
-        "inline": true,
-        "fileApi": true
+        "inline": false,
+        "fileApi": true,
+        "inlineErrorClass": "mime_rejected"
       }
     }
   },
@@ -139,9 +144,9 @@
     "description": "PowerPoint (legacy)",
     "models": {
       "gemini-flash-latest": {
-        "inline": false,
+        "inline": true,
         "fileApi": true,
-        "inlineErrorClass": "unknown"
+        "inlineErrorClass": "content_invalid"
       }
     }
   },
@@ -162,9 +167,8 @@
     "description": "Excel spreadsheet (OOXML)",
     "models": {
       "gemini-flash-latest": {
-        "inline": false,
-        "fileApi": true,
-        "inlineErrorClass": "unknown"
+        "inline": true,
+        "fileApi": true
       }
     }
   },
@@ -185,8 +189,9 @@
     "description": "WebAssembly",
     "models": {
       "gemini-flash-latest": {
-        "inline": true,
-        "fileApi": true
+        "inline": false,
+        "fileApi": true,
+        "inlineErrorClass": "mime_rejected"
       }
     }
   },
@@ -196,8 +201,9 @@
     "description": "TAR archive",
     "models": {
       "gemini-flash-latest": {
-        "inline": true,
-        "fileApi": true
+        "inline": false,
+        "fileApi": true,
+        "inlineErrorClass": "mime_rejected"
       }
     }
   },
@@ -207,8 +213,9 @@
     "description": "YAML data",
     "models": {
       "gemini-flash-latest": {
-        "inline": true,
-        "fileApi": true
+        "inline": false,
+        "fileApi": true,
+        "inlineErrorClass": "mime_rejected"
       }
     }
   },
@@ -229,8 +236,9 @@
     "description": "ZIP archive",
     "models": {
       "gemini-flash-latest": {
-        "inline": true,
-        "fileApi": true
+        "inline": false,
+        "fileApi": true,
+        "inlineErrorClass": "mime_rejected"
       }
     }
   },
@@ -273,9 +281,9 @@
     "description": "MIDI audio",
     "models": {
       "gemini-flash-latest": {
-        "inline": false,
+        "inline": true,
         "fileApi": true,
-        "inlineErrorClass": "unknown"
+        "inlineErrorClass": "content_invalid"
       }
     }
   },
@@ -362,8 +370,9 @@
     "description": "OpenType font",
     "models": {
       "gemini-flash-latest": {
-        "inline": true,
-        "fileApi": true
+        "inline": false,
+        "fileApi": true,
+        "inlineErrorClass": "mime_rejected"
       }
     }
   },
@@ -373,8 +382,9 @@
     "description": "TrueType font",
     "models": {
       "gemini-flash-latest": {
-        "inline": true,
-        "fileApi": true
+        "inline": false,
+        "fileApi": true,
+        "inlineErrorClass": "mime_rejected"
       }
     }
   },
@@ -384,8 +394,9 @@
     "description": "WOFF font",
     "models": {
       "gemini-flash-latest": {
-        "inline": true,
-        "fileApi": true
+        "inline": false,
+        "fileApi": true,
+        "inlineErrorClass": "mime_rejected"
       }
     }
   },
@@ -395,8 +406,9 @@
     "description": "WOFF2 font",
     "models": {
       "gemini-flash-latest": {
-        "inline": true,
-        "fileApi": true
+        "inline": false,
+        "fileApi": true,
+        "inlineErrorClass": "mime_rejected"
       }
     }
   },
@@ -516,8 +528,9 @@
     "description": "ICO icon",
     "models": {
       "gemini-flash-latest": {
-        "inline": true,
-        "fileApi": true
+        "inline": false,
+        "fileApi": true,
+        "inlineErrorClass": "mime_rejected"
       }
     }
   },
@@ -593,8 +606,9 @@
     "description": "C source",
     "models": {
       "gemini-flash-latest": {
-        "inline": true,
-        "fileApi": true
+        "inline": false,
+        "fileApi": true,
+        "inlineErrorClass": "mime_rejected"
       }
     }
   },
@@ -604,8 +618,9 @@
     "description": "C++ source",
     "models": {
       "gemini-flash-latest": {
-        "inline": true,
-        "fileApi": true
+        "inline": false,
+        "fileApi": true,
+        "inlineErrorClass": "mime_rejected"
       }
     }
   },
@@ -615,8 +630,9 @@
     "description": "Clojure source",
     "models": {
       "gemini-flash-latest": {
-        "inline": true,
-        "fileApi": true
+        "inline": false,
+        "fileApi": true,
+        "inlineErrorClass": "mime_rejected"
       }
     }
   },
@@ -626,8 +642,9 @@
     "description": "Diff/patch",
     "models": {
       "gemini-flash-latest": {
-        "inline": true,
-        "fileApi": true
+        "inline": false,
+        "fileApi": true,
+        "inlineErrorClass": "mime_rejected"
       }
     }
   },
@@ -637,8 +654,9 @@
     "description": "Elixir source",
     "models": {
       "gemini-flash-latest": {
-        "inline": true,
-        "fileApi": true
+        "inline": false,
+        "fileApi": true,
+        "inlineErrorClass": "mime_rejected"
       }
     }
   },
@@ -648,8 +666,9 @@
     "description": "Erlang source",
     "models": {
       "gemini-flash-latest": {
-        "inline": true,
-        "fileApi": true
+        "inline": false,
+        "fileApi": true,
+        "inlineErrorClass": "mime_rejected"
       }
     }
   },
@@ -659,8 +678,9 @@
     "description": "Go source",
     "models": {
       "gemini-flash-latest": {
-        "inline": true,
-        "fileApi": true
+        "inline": false,
+        "fileApi": true,
+        "inlineErrorClass": "mime_rejected"
       }
     }
   },
@@ -670,8 +690,9 @@
     "description": "Haskell source",
     "models": {
       "gemini-flash-latest": {
-        "inline": true,
-        "fileApi": true
+        "inline": false,
+        "fileApi": true,
+        "inlineErrorClass": "mime_rejected"
       }
     }
   },
@@ -681,8 +702,9 @@
     "description": "Java source",
     "models": {
       "gemini-flash-latest": {
-        "inline": true,
-        "fileApi": true
+        "inline": false,
+        "fileApi": true,
+        "inlineErrorClass": "mime_rejected"
       }
     }
   },
@@ -692,8 +714,9 @@
     "description": "Kotlin source",
     "models": {
       "gemini-flash-latest": {
-        "inline": true,
-        "fileApi": true
+        "inline": false,
+        "fileApi": true,
+        "inlineErrorClass": "mime_rejected"
       }
     }
   },
@@ -703,8 +726,9 @@
     "description": "Lua source",
     "models": {
       "gemini-flash-latest": {
-        "inline": true,
-        "fileApi": true
+        "inline": false,
+        "fileApi": true,
+        "inlineErrorClass": "mime_rejected"
       }
     }
   },
@@ -714,8 +738,9 @@
     "description": "Perl source",
     "models": {
       "gemini-flash-latest": {
-        "inline": true,
-        "fileApi": true
+        "inline": false,
+        "fileApi": true,
+        "inlineErrorClass": "mime_rejected"
       }
     }
   },
@@ -725,8 +750,9 @@
     "description": "PHP source",
     "models": {
       "gemini-flash-latest": {
-        "inline": true,
-        "fileApi": true
+        "inline": false,
+        "fileApi": true,
+        "inlineErrorClass": "mime_rejected"
       }
     }
   },
@@ -747,8 +773,9 @@
     "description": "Ruby source",
     "models": {
       "gemini-flash-latest": {
-        "inline": true,
-        "fileApi": true
+        "inline": false,
+        "fileApi": true,
+        "inlineErrorClass": "mime_rejected"
       }
     }
   },
@@ -758,8 +785,9 @@
     "description": "Rust source",
     "models": {
       "gemini-flash-latest": {
-        "inline": true,
-        "fileApi": true
+        "inline": false,
+        "fileApi": true,
+        "inlineErrorClass": "mime_rejected"
       }
     }
   },
@@ -769,8 +797,9 @@
     "description": "Scala source",
     "models": {
       "gemini-flash-latest": {
-        "inline": true,
-        "fileApi": true
+        "inline": false,
+        "fileApi": true,
+        "inlineErrorClass": "mime_rejected"
       }
     }
   },
@@ -780,8 +809,9 @@
     "description": "Shell script",
     "models": {
       "gemini-flash-latest": {
-        "inline": true,
-        "fileApi": true
+        "inline": false,
+        "fileApi": true,
+        "inlineErrorClass": "mime_rejected"
       }
     }
   },
@@ -791,8 +821,9 @@
     "description": "SQL",
     "models": {
       "gemini-flash-latest": {
-        "inline": true,
-        "fileApi": true
+        "inline": false,
+        "fileApi": true,
+        "inlineErrorClass": "mime_rejected"
       }
     }
   },
@@ -802,8 +833,9 @@
     "description": "Swift source",
     "models": {
       "gemini-flash-latest": {
-        "inline": true,
-        "fileApi": true
+        "inline": false,
+        "fileApi": true,
+        "inlineErrorClass": "mime_rejected"
       }
     }
   },
@@ -813,8 +845,9 @@
     "description": "TOML",
     "models": {
       "gemini-flash-latest": {
-        "inline": true,
-        "fileApi": true
+        "inline": false,
+        "fileApi": true,
+        "inlineErrorClass": "mime_rejected"
       }
     }
   },
@@ -835,8 +868,9 @@
     "description": "YAML",
     "models": {
       "gemini-flash-latest": {
-        "inline": true,
-        "fileApi": true
+        "inline": false,
+        "fileApi": true,
+        "inlineErrorClass": "mime_rejected"
       }
     }
   },
